@@ -1,4 +1,4 @@
-# Hello, I'm Natalie Wandiga 👋
+# Hello, I'm Natalie Wandiga 
 
 ### Civil Engineer | Construction Technology Enthusiast
 
@@ -10,7 +10,7 @@ I'm currently learning software development and documenting my journey as I expl
 
 ---
 
-## 🚀 My Main Project
+##  My Main Project
 
 ### MjengoLink — BUILD. CONNECT. DELIVER.
 
@@ -30,7 +30,7 @@ The vision is to create a platform that enables clients, contractors, consultant
 
 ---
 
-## 📚 What I'm Learning
+##  What I'm Learning
 
 I'm at the beginning of my software development journey. Some of the areas I'm currently exploring include:
 
@@ -42,7 +42,7 @@ I'm at the beginning of my software development journey. Some of the areas I'm c
 
 ---
 
-## 🏗️ Areas of Interest
+##  Areas of Interest
 
 - Civil and Structural Engineering
 - Construction Management
@@ -53,7 +53,7 @@ I'm at the beginning of my software development journey. Some of the areas I'm c
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I'm interested in connecting with engineers, software developers, construction professionals and innovators who are exploring ways to improve the built environment through technology.
 
